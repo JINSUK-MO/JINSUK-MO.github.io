@@ -11,6 +11,10 @@ sidebar:
 
 ## Awards by Year
 
+### 2026
+- **Outstanding Contribution Award**<br>
+Contributed as **Problem Designer** at Semiconductor Solverthon & Ideathon
+
 ### 2025
 - **Honorable Mention**<br>
   [The 6th Corrosion Case Poster Contest 2025](/corro/)
