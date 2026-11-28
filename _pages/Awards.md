@@ -13,7 +13,11 @@ sidebar:
 
 ### 2026
 - **Outstanding Contribution Award**<br>
-Contributed as **Problem Designer** at Semiconductor Solverthon & Ideathon
+Recognized for contributions as a **Problem Designer** for the Semiconductor Solverthon & Ideathon.
+
+Contributed to 4 of the 7 competition topics:
+-- **Independently designed** both Solverthon and Ideathon problems for *Lithography (Optics)* and *Etching*, as well as the Ideathon problem for *Ferroelectric Materials*.
+-- **Designed collaborately** for *Resistive Switching Devices*.
 
 ### 2025
 - **Honorable Mention**<br>
