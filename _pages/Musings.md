@@ -10,6 +10,5 @@ sidebar:
 ---
 <br>
 
-## Personal Insights
+## Personal Study or Insights
 
-I'm also interested in **ferroelectric and ferromagnetic** materials, and reactions e.g. **Faradaic reaction, diffusion, electromigration and electroosmosis**.
