@@ -12,3 +12,4 @@ sidebar:
 
 ## Personal Study or Insights
 
+- [Let's learn Spectroscopy](/spec/)
