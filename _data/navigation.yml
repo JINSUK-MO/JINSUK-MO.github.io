@@ -32,10 +32,9 @@ projects:
 activities:
 
 musings:
-  - title: ""
-    url: /mc/
-  - title: ""
-    url: /cmr/
+  - title: "Let's learn Spectroscopy"
+    url: /spec/
+
 
 2024_p:
   - title: "Alchemist Future Innovation Idea Competition"
